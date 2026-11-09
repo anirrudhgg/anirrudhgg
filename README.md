@@ -7,7 +7,7 @@ I'm looking for a **12-month internship (Pflichtpraktikum) in Berlin from Februa
 
 | Project | What it is | Tech |
 |---|---|---|
-| **RAG Pipeline** *(public soon)* | Local question answering over research papers with cited sources, evaluated against a plain LLM | LangChain · ChromaDB · Ollama · Streamlit |
+| [RAG Pipeline](https://github.com/anirrudhgg/RAG_Pipeline_Langchain)| Local question answering over research papers with cited sources, evaluated against a plain LLM | LangChain · ChromaDB · Ollama · Streamlit |
 | [Multi-User Chatroom](https://github.com/anirrudhgg/Python_Chatroom) | Multithreaded TCP chat server with a Rock Paper Scissors game, analysed in Wireshark | Python · sockets · threading |
 | [Gaming Subscription Database](https://github.com/anirrudhgg/console_gaming_subscription_database) | 10-table MySQL schema in 3NF with views, a stored procedure, a trigger and window-function queries | MySQL 8.0 |
 | [Backend Engineering Systems](https://github.com/anirrudhgg/Backend_Engineering_Systems) | Payment processor, Scrum board and Kanban scheduler, each with a test suite | Python · Decimal · heapq · unittest |
