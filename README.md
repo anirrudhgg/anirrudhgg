@@ -26,4 +26,10 @@ More: [E-Commerce OOP](https://github.com/anirrudhgg/python-ecommerce-OOP) · [E
 
 English (C1, IELTS 8.0) · German (A1, learning A2)
 
+#### Current Projects
+
+🔨 Currently building: 
+- **DocDesk:** a self-hosted document assistant (FastAPI, pgvector, Docker).
+- **RagAudit:** an open-source evaluation tool for RAG systems.
+
 📫 [LinkedIn](https://linkedin.com/in/anirudh-gopishankar-1b60b5337) · anirudhgopishankar@gmail.com
