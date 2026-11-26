@@ -28,7 +28,7 @@ English (C1, IELTS 8.0) · German (A1, learning A2)
 
 #### Current Projects
 
-🔨 Currently building: 
+ Currently building: 
 - **DocDesk:** a self-hosted document assistant (FastAPI, pgvector, Docker).
 - **RagAudit:** an open-source evaluation tool for RAG systems.
 
