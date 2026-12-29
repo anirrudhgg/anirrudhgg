@@ -22,10 +22,6 @@ More: [E-Commerce OOP](https://github.com/anirrudhgg/python-ecommerce-OOP) · [E
 - **AI:** LangChain · RAG · ChromaDB · sentence-transformers · Ollama · LLM evaluation
 - **Tools:** Git · GitHub Actions · Google Cloud (App Engine) · Streamlit · FFmpeg · Wireshark · Jupyter · Linux · unittest
 
-#### Languages
-
-English (C1, IELTS 8.0) · German (A1 certificate, learning A2)
-
 #### Currently building
 
 - **[DocDesk](https://github.com/anirrudhgg/DocDesk):** a self-hosted document assistant (FastAPI, pgvector, Docker). Estimated by March 2027.
