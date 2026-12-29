@@ -1,7 +1,6 @@
 ### Hi, I'm Anirudh 👋
 
 Computer Science student at **SRH Berlin**, focused on **backend development and applied AI** with Python.
-I'm looking for an **internship (Pflichtpraktikum) or Werkstudent role from February 2027**.
 
 #### Featured projects
 
